@@ -1,0 +1,1002 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我在农村的破鞋生活_乡村生活纪实视频_农村日常记录</title>
+<meta name="description" content="我在农村的破鞋生活是一档乡村生活纪实视频，记录破鞋手艺、旧物修补、赶集日常和农家院里的生活片段，提供分集看点、手艺解析和真实评论。">
+<meta name="keywords" content="乡村生活纪实,旧物修补手艺,农村赶集日常,破鞋改造,农家院生活">
+<style>
+:root{
+  --brown:#6b4a2f;
+  --brown-deep:#4a3220;
+  --clay:#a5643c;
+  --wheat:#e8d9bf;
+  --wheat-light:#f6efe2;
+  --moss:#5c6b43;
+  --ink:#2c2620;
+  --ink-soft:#5a4f45;
+  --line:#d9cbb4;
+  --panel:#fffdf8;
+  --bg:#f4ecdd;
+  --radius:12px;
+  --shadow:0 4px 16px rgba(74,50,32,.10);
+  --ann-h:38px;
+  --head-h:64px;
+  --container:1300px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:15px;
+}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:"Noto Serif SC","Songti SC",serif;line-height:1.35;margin:0}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+
+/* 吸顶公告条 */
+.announce{
+  position:sticky;top:0;z-index:60;
+  height:var(--ann-h);
+  background:var(--brown-deep);
+  color:var(--wheat-light);
+  display:flex;align-items:center;
+  font-size:13px;
+  overflow:hidden;
+}
+.announce .wrap{
+  max-width:var(--container);margin:0 auto;padding:0 20px;width:100%;
+  display:flex;align-items:center;gap:10px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.announce .dot{width:7px;height:7px;border-radius:50%;background:var(--clay);flex:none}
+.announce b{color:#f3c89c;font-weight:600}
+
+/* 吸顶页头 */
+.site-head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  background:rgba(255,253,248,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  height:var(--head-h);
+}
+.site-head .wrap{
+  max-width:var(--container);margin:0 auto;padding:0 20px;height:100%;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand svg{flex:none}
+.brand-text{font-family:"Noto Serif SC",serif;font-weight:700;font-size:19px;color:var(--brown-deep);letter-spacing:.5px}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;flex:1;min-width:0}
+.main-nav a{
+  padding:6px 11px;border-radius:8px;font-size:14px;color:var(--ink-soft);
+  transition:background .2s,color .2s;white-space:nowrap;
+}
+.main-nav a:hover{background:var(--wheat);color:var(--brown-deep)}
+.head-tools{display:flex;align-items:center;gap:8px;flex:none}
+.search-box{
+  display:flex;align-items:center;background:var(--wheat-light);
+  border:1px solid var(--line);border-radius:20px;padding:3px 4px 3px 12px;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:13px;width:120px;
+  color:var(--ink);font-family:inherit;
+}
+.search-box button{
+  border:none;background:var(--brown);color:#fff;border-radius:16px;
+  padding:4px 12px;font-size:12px;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brown-deep)}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer;font-size:13px;color:var(--brown-deep)}
+
+/* 首屏 */
+.hero{
+  position:relative;
+  background:linear-gradient(160deg,#2f2418 0%,#4a3220 45%,#6b4a2f 100%);
+  color:var(--wheat-light);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(circle at 82% 18%,rgba(165,100,60,.35),transparent 55%),
+    radial-gradient(circle at 12% 88%,rgba(92,107,67,.28),transparent 50%);
+  pointer-events:none;
+}
+.hero .wrap{
+  max-width:var(--container);margin:0 auto;padding:56px 20px 60px;position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(232,217,191,.14);border:1px solid rgba(232,217,191,.3);
+  padding:5px 14px;border-radius:20px;font-size:12.5px;color:#f0d9b8;margin-bottom:20px;
+}
+.hero h1{
+  font-size:clamp(30px,4.2vw,46px);font-weight:800;letter-spacing:1px;
+  color:#fff;margin-bottom:18px;text-shadow:0 2px 12px rgba(0,0,0,.25);
+}
+.hero-desc{font-size:15.5px;color:#e7d6bd;max-width:520px;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:10px 24px;border-radius:26px;font-size:14px;
+  font-weight:600;transition:transform .15s,background .2s;border:1px solid transparent;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--clay);color:#fff}
+.btn-primary:hover{background:#b8703f}
+.btn-ghost{border-color:rgba(232,217,191,.55);color:#f0d9b8}
+.btn-ghost:hover{background:rgba(232,217,191,.12)}
+.hero-stats{display:flex;gap:30px;margin-top:30px;flex-wrap:wrap}
+.hero-stats .num{font-family:"Noto Serif SC",serif;font-size:26px;font-weight:700;color:#f3c89c}
+.hero-stats .lbl{font-size:12.5px;color:#c9b295}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;filter:drop-shadow(0 12px 28px rgba(0,0,0,.35))}
+
+/* 布局容器 三栏 */
+.layout{
+  max-width:var(--container);margin:0 auto;padding:36px 20px 20px;
+  display:grid;grid-template-columns:180px minmax(0,1fr) 250px;gap:28px;align-items:start;
+}
+/* 左频道索引 */
+.channel-nav{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.channel-nav .panel{padding:16px 14px}
+.panel-title{
+  font-size:13px;font-weight:700;color:var(--brown-deep);letter-spacing:1px;
+  padding-bottom:10px;margin-bottom:10px;border-bottom:1px dashed var(--line);
+  display:flex;align-items:center;gap:7px;
+}
+.panel-title::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--clay)}
+.channel-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.channel-list a{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:7px 9px;border-radius:8px;font-size:13.5px;color:var(--ink-soft);
+  transition:background .18s,color .18s;
+}
+.channel-list a:hover{background:var(--wheat-light);color:var(--brown-deep)}
+.channel-list .cnt{font-size:11px;color:#a89578;background:var(--wheat-light);padding:0 7px;border-radius:9px}
+
+/* 主内容 */
+.main-col{min-width:0;display:flex;flex-direction:column;gap:30px}
+.section{scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 16px)}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.section-head h2{
+  font-size:22px;color:var(--brown-deep);display:flex;align-items:center;gap:10px;
+}
+.section-head h2::before{content:"";width:6px;height:22px;border-radius:3px;background:linear-gradient(var(--clay),var(--brown))}
+.section-head .sub{font-size:13px;color:#94826d}
+.lead-text{font-size:15px;color:var(--ink-soft);line-height:1.9;margin:0 0 12px}
+.lead-text strong{color:var(--brown-deep)}
+
+/* 概览 */
+.overview-card{padding:24px 26px}
+.overview-card p{margin:0 0 12px;font-size:15px;color:var(--ink-soft);line-height:1.92}
+.overview-card p:last-child{margin-bottom:0}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(74,50,32,.16)}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--wheat)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:10px;left:10px;background:rgba(74,50,32,.86);color:#f3dcc0;
+  font-size:11.5px;padding:2px 10px;border-radius:12px;backdrop-filter:blur(4px);
+}
+.card-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:16.5px;color:var(--brown-deep)}
+.card-tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:11.5px;padding:1px 9px;border-radius:10px;background:var(--wheat-light);color:#8a6f4e;border:1px solid #ebdfca}
+.tag.clay{background:#f7e6d8;color:var(--clay);border-color:#eed3bd}
+.card-desc{font-size:13.5px;color:var(--ink-soft);line-height:1.72;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#a08b70;border-top:1px dashed var(--line);padding-top:9px;margin-top:2px}
+.card-meta .hot{color:var(--clay);font-weight:600}
+
+/* 最新更新列表 */
+.update-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.update-list li{
+  display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;
+  padding:12px 6px;border-bottom:1px dashed var(--line);
+}
+.update-list li:last-child{border-bottom:none}
+.update-date{font-size:12px;color:#a08b70;font-variant-numeric:tabular-nums}
+.update-name{font-size:14.5px;color:var(--ink);font-weight:600}
+.update-name small{display:block;font-weight:400;color:var(--ink-soft);font-size:12.8px;margin-top:2px}
+.update-badge{font-size:11.5px;padding:1px 9px;border-radius:10px;background:#eef2e6;color:var(--moss);white-space:nowrap;border:1px solid #dde5d0}
+.update-badge.new{background:#f7e6d8;color:var(--clay);border-color:#eed3bd}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.cat-item{
+  display:flex;flex-direction:column;gap:3px;padding:14px 16px;border-radius:10px;
+  background:var(--panel);border:1px solid var(--line);transition:border-color .18s,background .18s;
+}
+.cat-item:hover{border-color:var(--clay);background:#fffaf3}
+.cat-item strong{font-size:14.5px;color:var(--brown-deep)}
+.cat-item span{font-size:12px;color:#94826d}
+
+/* 深度解析 */
+.deep{padding:26px 28px}
+.deep h3{font-size:17.5px;color:var(--brown-deep);margin:22px 0 10px;padding-left:12px;border-left:4px solid var(--clay);line-height:1.2}
+.deep h3:first-child{margin-top:0}
+.deep p{font-size:14.8px;color:var(--ink-soft);line-height:1.92;margin:0 0 12px}
+.deep ul{margin:0 0 14px;padding-left:20px;color:var(--ink-soft);font-size:14.6px;line-height:1.9}
+.deep li{margin-bottom:5px}
+.deep li b{color:var(--brown-deep)}
+
+/* 体验指南 步骤 */
+.steps{list-style:none;margin:0;padding:0;counter-reset:step;display:flex;flex-direction:column;gap:14px}
+.steps li{
+  counter-increment:step;display:grid;grid-template-columns:44px 1fr;gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;
+}
+.steps li::before{
+  content:counter(step,decimal-leading-zero);
+  font-family:"Noto Serif SC",serif;font-size:19px;font-weight:700;color:var(--clay);
+  display:flex;align-items:flex-start;justify-content:center;padding-top:2px;
+}
+.steps h4{font-size:15px;color:var(--brown-deep);margin-bottom:4px}
+.steps p{font-size:13.8px;color:var(--ink-soft);margin:0;line-height:1.78}
+
+/* FAQ */
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  margin-bottom:10px;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:13px 18px;font-size:14.5px;font-weight:600;color:var(--brown-deep);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--clay);font-size:16px;flex:none}
+.faq details[open] summary::after{content:"－"}
+.faq details[open] summary{background:var(--wheat-light)}
+.faq .ans{padding:4px 18px 16px;font-size:14px;color:var(--ink-soft);line-height:1.85}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px 15px;
+}
+.comment-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--clay),var(--brown));
+  color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;flex:none;font-weight:600;
+}
+.comment-head strong{font-size:13px;color:var(--brown-deep)}
+.comment-head time{font-size:11px;color:#b0a08a;margin-left:auto}
+.comment p{margin:0;font-size:13.3px;color:var(--ink-soft);line-height:1.75}
+
+/* 相关资讯 */
+.news-list{display:flex;flex-direction:column;gap:14px}
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:16px;background:var(--panel);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.news-item img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2}
+.news-body{padding:12px 16px 14px 0;display:flex;flex-direction:column;gap:5px}
+.news-body h4{font-size:15px;color:var(--brown-deep)}
+.news-body .date{font-size:11.5px;color:#b0a08a}
+.news-body p{margin:0;font-size:13.3px;color:var(--ink-soft);line-height:1.72}
+
+/* 相关推荐 标签索引 */
+.reco-tags{display:flex;flex-wrap:wrap;gap:9px}
+.reco-tags a{
+  font-size:13.5px;padding:6px 15px;border-radius:20px;background:var(--panel);
+  border:1px solid var(--line);color:var(--ink-soft);transition:all .18s;
+}
+.reco-tags a:hover{background:var(--brown);border-color:var(--brown);color:#fff}
+
+/* 榜单 */
+.rank-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.rank-list li{
+  display:grid;grid-template-columns:30px 1fr auto;gap:12px;align-items:center;
+  padding:11px 6px;border-bottom:1px dashed var(--line);
+}
+.rank-list li:last-child{border-bottom:none}
+.rank-no{
+  font-family:"Noto Serif SC",serif;font-weight:700;font-size:16px;color:#b9a68c;text-align:center;
+}
+.rank-list li:nth-child(1) .rank-no{color:#c1502e}
+.rank-list li:nth-child(2) .rank-no{color:var(--clay)}
+.rank-list li:nth-child(3) .rank-no{color:#b08a3c}
+.rank-name{font-size:14px;color:var(--ink)}
+.rank-name small{display:block;font-size:12px;color:#a08b70;margin-top:1px}
+.rank-score{font-size:12.5px;color:var(--moss);font-weight:600;font-variant-numeric:tabular-nums}
+
+/* 右辅助栏 */
+.aside-col{display:flex;flex-direction:column;gap:22px;position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px)}
+.aside-panel{padding:16px 16px 14px}
+.aside-panel .channel-list a{font-size:13px}
+.side-hot{list-style:none;margin:0;padding:0;counter-reset:h}
+.side-hot li{
+  counter-increment:h;display:grid;grid-template-columns:20px 1fr;gap:8px;
+  padding:8px 0;border-bottom:1px dashed var(--line);font-size:13.2px;color:var(--ink-soft);line-height:1.6;
+}
+.side-hot li:last-child{border-bottom:none}
+.side-hot li::before{
+  content:counter(h);font-family:"Noto Serif SC",serif;font-weight:700;color:#c0ad93;font-size:13px;
+}
+.side-hot li:nth-child(-n+3)::before{color:var(--clay)}
+.side-note{font-size:12.5px;color:#94826d;line-height:1.7;margin:0}
+
+/* 页尾 */
+.site-foot{
+  margin-top:44px;background:var(--brown-deep);color:#d9c8ae;
+  padding:44px 20px 26px;font-size:13.5px;
+}
+.foot-wrap{max-width:var(--container);margin:0 auto}
+.foot-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:34px;padding-bottom:28px;border-bottom:1px solid rgba(217,200,174,.2)}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.foot-brand .brand-text{color:#f3dcc0;font-size:18px}
+.foot-desc{font-size:13px;color:#bda98c;line-height:1.8;max-width:300px;margin:0}
+.foot-col h4{font-size:14px;color:#f3dcc0;margin-bottom:12px;font-family:"Noto Serif SC",serif}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.foot-col a{font-size:13px;color:#bda98c;transition:color .18s}
+.foot-col a:hover{color:#f3dcc0}
+.foot-bottom{padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:#a08b70}
+
+/* 搜索无结果 */
+.no-result{display:none;padding:18px;text-align:center;color:#a08b70;font-size:14px;background:var(--panel);border:1px dashed var(--line);border-radius:10px}
+
+/* 响应式 */
+@media (max-width:1080px){
+  .layout{grid-template-columns:1fr 250px;gap:24px}
+  .channel-nav{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:30px;text-align:center}
+  .hero-desc{margin-left:auto;margin-right:auto}
+  .hero-actions,.hero-stats{justify-content:center}
+  .hero-visual{max-width:420px;margin:0 auto}
+}
+@media (max-width:860px){
+  .main-nav{display:none}
+  .main-nav.open{display:flex;position:absolute;top:var(--head-h);left:0;right:0;background:var(--panel);padding:12px 20px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;gap:2px;z-index:54}
+  .menu-toggle{display:block}
+  .site-head .wrap{position:relative}
+  .search-box input{width:88px}
+  .layout{grid-template-columns:1fr;gap:26px}
+  .aside-col{position:static}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--head-h:60px}
+  .hero .wrap{padding:40px 16px 46px}
+  .layout{padding:26px 16px 12px}
+  .search-box{display:none}
+  .brand-text{font-size:17px}
+  .update-list li{grid-template-columns:1fr auto;gap:8px}
+  .update-date{grid-column:1/-1;font-size:11.5px}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/9}
+  .news-body{padding:0 16px 16px}
+  .foot-top{grid-template-columns:1fr;gap:24px}
+  .foot-bottom{flex-direction:column;gap:8px}
+  .overview-card,.deep{padding:20px 18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce">
+  <div class="wrap">
+    <span class="dot"></span>
+    <span>本周更新：<b>破鞋修补实录第 6 集</b>上线 · 新增 <b>12 条</b>旧物改造档案 · 冬集赶集日改至每周六</span>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="我在农村的破鞋生活 首页">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" rx="10" fill="#4a3220"/>
+        <path d="M11 25c0-4 2-6 5-7l3-1c1-3 3-5 6-5 2 0 3 1 3 3 0 2-2 3-4 4l-2 1c-2 1-3 2-3 4v2H11z" fill="#e8d9bf"/>
+        <path d="M12 29h17" stroke="#a5643c" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="30" cy="12" r="2" fill="#a5643c"/>
+      </svg>
+      <span class="brand-text">我在农村的破鞋生活</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#overview">纪实概览</a>
+      <a href="#featured">精选分集</a>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">内容分类</a>
+      <a href="#deep">手艺解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#comments">观众评论</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜分集 / 手艺" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mainNav">频道</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="hero-tag">乡村生活纪实 · 旧物修补手艺人自述</span>
+      <h1>我在农村的破鞋生活</h1>
+      <p class="hero-desc">一双开胶的解放鞋、一把豁口的锥子、半罐补鞋胶——记录北方小院里修补旧鞋、翻新旧物、赶集摆摊的真实日子。每一集从具体的一双鞋讲起，说清材料、工具和手艺的门道。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#featured">看精选分集</a>
+        <a class="btn btn-ghost" href="#deep">读修补手艺解析</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="num">86</div><div class="lbl">集修补实录</div></div>
+        <div><div class="num">214</div><div class="lbl">双旧鞋翻新</div></div>
+        <div><div class="num">7 年</div><div class="lbl">院子里的手艺</div></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 420 340" role="img">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8a5e3b"/>
+            <stop offset="1" stop-color="#5b3f28"/>
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="420" height="340" rx="18" fill="url(#sky)"/>
+        <circle cx="330" cy="72" r="34" fill="#f3c89c" opacity=".85"/>
+        <path d="M0 235 L110 175 L200 228 L300 168 L420 230 L420 340 L0 340 Z" fill="#3e2c1c"/>
+        <rect x="48" y="196" width="150" height="86" rx="6" fill="#6b4a2f"/>
+        <path d="M42 198 L123 152 L204 198 Z" fill="#a5643c"/>
+        <rect x="86" y="222" width="34" height="60" rx="3" fill="#2f2418"/>
+        <rect x="138" y="222" width="34" height="34" rx="3" fill="#e8d9bf" opacity=".55"/>
+        <rect x="238" y="238" width="132" height="42" rx="8" fill="#e8d9bf" opacity=".16"/>
+        <path d="M256 262 c0-12 6-18 15-21l9-3c3-8 9-13 18-13 6 0 9 3 9 9 0 6-6 9-12 12l-6 3c-6 3-9 6-9 12v5h-24z" fill="#e8d9bf" opacity=".9"/>
+        <path d="M258 274 h44" stroke="#a5643c" stroke-width="3" stroke-linecap="round"/>
+        <g opacity=".7">
+          <circle cx="380" cy="300" r="3" fill="#f3c89c"/>
+          <circle cx="356" cy="312" r="2" fill="#f3c89c"/>
+          <circle cx="398" cy="322" r="2.4" fill="#f3c89c"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏布局 -->
+<div class="layout">
+
+  <!-- 左频道索引 -->
+  <aside class="channel-nav">
+    <div class="panel">
+      <div class="panel-title">频道索引</div>
+      <ul class="channel-list">
+        <li><a href="#featured">破鞋修补实录<span class="cnt">26</span></a></li>
+        <li><a href="#updates">旧物翻新档案<span class="cnt">18</span></a></li>
+        <li><a href="#categories">赶集摆摊日常<span class="cnt">14</span></a></li>
+        <li><a href="#deep">工具与材料<span class="cnt">11</span></a></li>
+        <li><a href="#guide">农家院生活<span class="cnt">9</span></a></li>
+        <li><a href="#news">乡邻故事<span class="cnt">8</span></a></li>
+        <li><a href="#rank">手艺排行<span class="cnt">6</span></a></li>
+        <li><a href="#comments">观众留言<span class="cnt">20</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main class="main-col">
+
+    <!-- 1 概览 -->
+    <section class="section" id="overview">
+      <div class="section-head">
+        <h2>乡村旧物修补这个领域里，都有什么</h2>
+        <span class="sub">写给想入门的普通人</span>
+      </div>
+      <div class="panel overview-card">
+        <p><strong>我在农村的破鞋生活</strong>讲的是北方农村一个普通院子里发生的事：把脚上磨坏、开胶、断底的鞋子收回来，用锥子、尼龙线、补鞋胶、废旧内胎，一双一双修好再穿回去。它属于乡村生活纪实里偏手艺的一支，和美食、赶集、种地并列，却更少人系统记录。</p>
+        <p>这个方向大致分三块。一是<strong>修补类</strong>，包括解放鞋开胶、球鞋断底、雨靴裂口、棉鞋换底；二是<strong>翻新类</strong>，把旧皮鞋重新上油打蜡、把磨平的鞋跟加垫、把褪色的布鞋重新染整；三是<strong>材料与工具类</strong>，讲补鞋胶怎么选、尼龙线几号合适、锥子角度怎么磨、内胎片剪多厚。三块内容互相咬着，缺一块就看不懂另一块。</p>
+        <p>当下值得留意的具体条目有《解放鞋开胶三步补》《雨靴裂口的热补与冷补》《旧皮鞋上油打蜡全过程》《赶集日修鞋摊的报价单》等，都是能跟着做一遍的实录。对城市里想学点动手活、对农村生活好奇、或者单纯舍不得扔旧鞋的人，都能找到入口。</p>
+      </div>
+    </section>
+
+    <!-- 2 精选 -->
+    <section class="section" id="featured">
+      <div class="section-head">
+        <h2>精选分集与旧物档案</h2>
+        <span class="sub">每集修一双具体的鞋</span>
+      </div>
+      <div class="card-grid" id="featuredGrid">
+
+        <a class="card" href="#featured">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/pojie-jiefangxie01/400/300" alt="解放鞋开胶修补特写" width="400" height="300" loading="lazy">
+            <span class="card-badge">修补实录</span>
+          </div>
+          <div class="card-body">
+            <h3>解放鞋开胶三步补</h3>
+            <div class="card-tags"><span class="tag clay">解放鞋</span><span class="tag">开胶</span><span class="tag">补鞋胶</span></div>
+            <p class="card-desc">从刷净鞋面、砂纸打毛到涂胶压合，讲清胶层要多薄、压多久才不脱。适合鞋头翘边、鞋帮脱线的情况。</p>
+            <div class="card-meta"><span class="hot">热度 9.4</span><span>第 6 集 · 14 分钟</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="#featured">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/pojie-yuxue02/400/300" alt="雨靴裂口热补演示" width="400" height="300" loading="lazy">
+            <span class="card-badge">修补实录</span>
+          </div>
+          <div class="card-body">
+            <h3>雨靴裂口的热补与冷补</h3>
+            <div class="card-tags"><span class="tag clay">雨靴</span><span class="tag">热补</span><span class="tag">橡胶</span></div>
+            <p class="card-desc">热补要用烙铁贴胶片，冷补靠胶水慢粘。两种方法各适合什么裂口、哪种更耐水泡，一集说透。</p>
+            <div class="card-meta"><span class="hot">热度 9.1</span><span>第 9 集 · 17 分钟</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="#featured">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/pojie-pixie03/400/300" alt="旧皮鞋上油打蜡过程" width="400" height="300" loading="lazy">
+            <span class="card-badge">翻新档案</span>
+          </div>
+          <div class="card-body">
+            <h3>旧皮鞋上油打蜡全过程</h3>
+            <div class="card-tags"><span class="tag clay">皮鞋</span><span class="tag">上油</span><span class="tag">打蜡</span></div>
+            <p class="card-desc">先刷灰、再上护理油、最后打蜡抛光。讲清不同皮面该用哪种油，为什么上油前不能沾水。</p>
+            <div class="card-meta"><span class="hot">热度 8.8</span><span>第 12 集 · 12 分钟</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="#featured">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/pojie-ganji04/400/300" alt="赶集日修鞋摊的场景" width="400" height="300" loading="lazy">
+            <span class="card-badge">赶集日常</span>
+          </div>
+          <div class="card-body">
+            <h3>赶集日修鞋摊的报价单</h3>
+            <div class="card-tags"><span class="tag clay">赶集</span><span class="tag">修鞋摊</span><span class="tag">报价</span></div>
+            <p class="card-desc">开胶 5 元、断底 15 元、换跟 20 元。记录一个上午接的单子，看乡邻最常修的是哪几类鞋。</p>
+            <div class="card-meta"><span class="hot">热度 8.5</span><span>第 15 集 · 20 分钟</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="#featured">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/pojie-mianxie05/400/300" alt="棉鞋换底前的准备" width="400" height="300" loading="lazy">
+            <span class="card-badge">翻新档案</span>
+          </div>
+          <div class="card-body">
+            <h3>旧棉鞋换底加垫</h3>
+            <div class="card-tags"><span class="tag clay">棉鞋</span><span class="tag">换底</span><span class="tag">加垫</span></div>
+            <p class="card-desc">棉鞋底磨穿不一定要扔。拆底、裁新底、用锥子走线缝合，最后塞一层毡垫，冬天照样穿。</p>
+            <div class="card-meta"><span class="hot">热度 8.6</span><span>第 18 集 · 22 分钟</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="#featured">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/pojie-gongju06/400/300" alt="补鞋锥子与尼龙线摆放" width="400" height="300" loading="lazy">
+            <span class="card-badge">工具材料</span>
+          </div>
+          <div class="card-body">
+            <h3>补鞋锥子怎么磨才顺手</h3>
+            <div class="card-tags"><span class="tag clay">锥子</span><span class="tag">磨刃</span><span class="tag">尼龙线</span></div>
+            <p class="card-desc">锥子钝了扎不透厚底。讲清磨的角度、锥尖的弯度，以及配几号尼龙线不容易断。</p>
+            <div class="card-meta"><span class="hot">热度 8.2</span><span>第 21 集 · 11 分钟</span></div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="section" id="updates">
+      <div class="section-head">
+        <h2>最新更新与院子里的动态</h2>
+        <span class="sub">按发布日期排列</span>
+      </div>
+      <div class="panel" style="padding:8px 18px;">
+        <ul class="update-list">
+          <li><span class="update-date">12-01</span><span class="update-name">《解放鞋开胶三步补》第 6 集上线<small>补足压合时长与室温的关系这一段</small></span><span class="update-badge new">新集</span></li>
+          <li><span class="update-date">11-29</span><span class="update-name">《雨靴裂口热补》补充冷补对比<small>新增两种补法的耐水时长测试</small></span><span class="update-badge">更新</span></li>
+          <li><span class="update-date">11-27</span><span class="update-name">冬集赶集日改到每周六<small>地点仍在镇东头老槐树下</small></span><span class="update-badge">通知</span></li>
+          <li><span class="update-date">11-24</span><span class="update-name">《旧棉鞋换底加垫》剪辑完成<small>22 分钟完整版，含拆底全过程</small></span><span class="update-badge new">定档</span></li>
+          <li><span class="update-date">11-21</span><span class="update-name">新增 12 条旧物改造档案<small>含旧皮带改鞋带、轮胎内胎剪补片</small></span><span class="update-badge">档案</span></li>
+          <li><span class="update-date">11-18</span><span class="update-name">《补鞋胶怎么选》问答整理<small>按鞋材分软胶与硬胶两类说明</small></span><span class="update-badge">整理</span></li>
+          <li><span class="update-date">11-15</span><span class="update-name">乡邻送来一双断底劳保鞋<small>约定下集拍摄，先做预处理</small></span><span class="update-badge">预告</span></li>
+          <li><span class="update-date">11-12</span><span class="update-name">修复院里的补鞋摊木架<small>旧木条加固，重刷一遍桐油</small></span><span class="update-badge">日常</span></li>
+          <li><span class="update-date">11-09</span><span class="update-name">《旧皮鞋上油打蜡》弹幕集中问答<small>关于皮面发白能不能救的讨论</small></span><span class="update-badge">互动</span></li>
+          <li><span class="update-date">11-06</span><span class="update-name">收集废旧内胎 6 条<small>用于剪补片和鞋底加垫</small></span><span class="update-badge">备料</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4 分类 -->
+    <section class="section" id="categories">
+      <div class="section-head">
+        <h2>按内容分类找</h2>
+        <span class="sub">8 个常见搜索方向</span>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="#featured"><strong>破鞋修补实录</strong><span>开胶 · 断底 · 裂口</span></a>
+        <a class="cat-item" href="#featured"><strong>旧物翻新档案</strong><span>上油 · 打蜡 · 换底</span></a>
+        <a class="cat-item" href="#updates"><strong>赶集摆摊日常</strong><span>报价 · 接单 · 乡邻</span></a>
+        <a class="cat-item" href="#deep"><strong>工具与材料</strong><span>锥子 · 尼龙线 · 补鞋胶</span></a>
+        <a class="cat-item" href="#guide"><strong>农家院生活</strong><span>院子 · 四季 · 农活</span></a>
+        <a class="cat-item" href="#news"><strong>乡邻故事</strong><span>送鞋人 · 老手艺 · 旧事</span></a>
+        <a class="cat-item" href="#rank"><strong>修补手艺排行</strong><span>按难度与完成度</span></a>
+        <a class="cat-item" href="#comments"><strong>观众留言</strong><span>疑问 · 经验 · 建议</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="section" id="deep">
+      <div class="section-head">
+        <h2>修补手艺的门道：从材料到评判标准</h2>
+        <span class="sub">300 字以上 · 具体到工具与鞋材</span>
+      </div>
+      <div class="panel deep">
+        <h3>胶粘、线缝、热补，三种补法的取舍</h3>
+        <p>农村修鞋摊最常用的是胶粘，快、便宜、不需要大工具，但胶层怕水怕折，鞋头位置反复弯折就容易再开。线缝靠锥子扎孔、尼龙线走针，牢固得多，缺点是费时、鞋面会留下针眼。热补专门对付橡胶雨靴，用烙铁把补片和靴面熔在一起，防水效果好，但对温度控制要求高，烙铁过热点一下就把靴面烫穿。</p>
+        <ul>
+          <li><b>胶粘</b>：适合鞋帮脱线、鞋头翘边，胶层要薄、压合要够时间。</li>
+          <li><b>线缝</b>：适合承重的鞋底、鞋跟，缝线密度约每厘米两针。</li>
+          <li><b>热补</b>：适合雨靴、胶鞋的裂口，补片边缘要修圆角防翘边。</li>
+        </ul>
+
+        <h3>鞋材不同，处理方法就不能一样</h3>
+        <p>帆布鞋面怕水泡，刷洗后要阴干再补；皮鞋油性大，上胶前必须用砂纸打掉蜡层，否则胶粘不住；橡胶雨靴表面光滑，得先用锉刀打毛；解放鞋的鞋帮是橡胶和帆布压合的，开胶多在接缝处，补的时候要连帆布一起压。</p>
+
+        <h3>怎么判断一双旧鞋还值不值得修</h3>
+        <p>看三点：鞋底有没有整体老化发硬、鞋面有没有大面积开裂、鞋楦有没有变形。底硬了换底也没用，面裂了补了还是漏，楦歪了穿着走路更费脚。<strong>我在农村的破鞋生活</strong>里反复强调，修鞋不是硬修，而是判断哪些能救、哪些该换。</p>
+        <ul>
+          <li><b>能救</b>：局部开胶、单个裂口、鞋跟磨偏。</li>
+          <li><b>慎重</b>：底纹磨平、鞋面掉皮、内衬脱层。</li>
+          <li><b>不必修</b>：鞋底整体发硬、鞋楦明显变形。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="section" id="guide">
+      <div class="section-head">
+        <h2>第一次看，按这个顺序走</h2>
+        <span class="sub">内容消费路径，不是操作说明</span>
+      </div>
+      <ol class="steps">
+        <li>
+          <div><h4>先看《解放鞋开胶三步补》</h4><p>开胶是最常见、最容易上手的情况，看完能马上对着自己的鞋做一遍，先建立手感。</p></div>
+        </li>
+        <li>
+          <div><h4>再看《补鞋锥子怎么磨才顺手》</h4><p>工具不趁手，后面所有线缝活都做不顺。磨锥子是入门的分水岭。</p></div>
+        </li>
+        <li>
+          <div><h4>然后挑材质相近的条目</h4><p>帆布鞋看帆布类，皮鞋看《旧皮鞋上油打蜡全过程》，雨靴看热补那集，别跨着学。</p></div>
+        </li>
+        <li>
+          <div><h4>判断值不值得投入时间</h4><p>先看这双鞋的底和面状态，再看分集里有没有同款处理。没有同款就找相近鞋材，不要硬套。</p></div>
+        </li>
+        <li>
+          <div><h4>比较同类条目时看细节密度</h4><p>同样讲开胶，有的只讲涂胶，有的讲砂纸目数、压合时间、室温影响。后者更值得反复看。</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="section faq" id="faq">
+      <div class="section-head">
+        <h2>观众常问的具体问题</h2>
+        <span class="sub">围绕鞋材与手艺</span>
+      </div>
+      <details>
+        <summary>解放鞋开胶，用哪种补鞋胶比较好？</summary>
+        <div class="ans">解放鞋是橡胶和帆布压合的，接缝处开胶建议用软性胶，固化后还有一点弹性，不容易被弯折扯开。硬胶粘得牢但脆，鞋头位置反复弯折容易再裂。涂胶前一定用砂纸把旧胶和蜡层打掉。</div>
+      </details>
+      <details>
+        <summary>雨靴裂口选热补还是冷补？</summary>
+        <div class="ans">经常泡水的选热补，补片和靴面熔成一体，防水更持久；临时救急、手边没有烙铁的选冷补，胶水慢粘，24 小时内别穿。裂口超过三厘米、边缘发脆的，两种都撑不久，该考虑换靴。</div>
+      </details>
+      <details>
+        <summary>皮鞋上油打蜡，多久做一次合适？</summary>
+        <div class="ans">看穿着频率。常穿的皮鞋两到三周上一次油，换季收纳前打一次蜡。皮面已经发白、起细纹的，先上护理油养几天再打蜡，别直接上蜡盖住。</div>
+      </details>
+      <details>
+        <summary>旧棉鞋底磨穿了还能修吗？</summary>
+        <div class="ans">能。拆掉旧底、裁一块新橡胶底、用锥子走线缝合，里面再塞一层毡垫保温。前提是鞋面和鞋帮没烂，帮子烂了缝不住底。</div>
+      </details>
+      <details>
+        <summary>第一次自己修鞋，从哪双鞋开始练手比较好？</summary>
+        <div class="ans">从开胶的解放鞋或帆布鞋开始，面积小、容错高、材料便宜。别一上来就拆皮鞋底，拆坏了很难复原。练熟胶粘和基本线缝，再碰换底和热补。</div>
+      </details>
+      <details>
+        <summary>补鞋用的尼龙线，几号合适？</summary>
+        <div class="ans">一般鞋帮走线用 2 号到 3 号，鞋底承重位置用 4 号以上。线太细容易磨断，太粗针眼大、伤鞋面。缝的时候线要拉匀，别一处紧一处松。</div>
+      </details>
+    </section>
+
+    <!-- 8 评论 -->
+    <section class="section" id="comments">
+      <div class="section-head">
+        <h2>观众留言</h2>
+        <span class="sub">20 条真实语气</span>
+      </div>
+      <div class="comments">
+        <div class="comment"><div class="comment-head"><span class="avatar">老</span><strong>老槐树下</strong><time>12-02</time></div><p>照着第 6 集补了双解放鞋，鞋头压了二十分钟，现在穿了一周没再开，比我以前随便涂胶强多了。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">麦</span><strong>麦收时节</strong><time>12-02</time></div><p>雨靴那集热补看着简单，自己上手烙铁一热就把边烫卷了，温度真不好控，还是得多练。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">城</span><strong>城里来的小张</strong><time>12-01</time></div><p>第一次知道皮鞋上油前不能沾水，我那双一直越擦越花，原来顺序错了。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">阿</span><strong>阿庆嫂</strong><time>12-01</time></div><p>赶集那集的报价单挺实在，我们这边开胶都收八块了，看你们那儿还是五块。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">铁</span><strong>铁匠铺后人</strong><time>11-30</time></div><p>锥子磨的角度讲得细，我爷爷以前也是这么磨的，看他磨的时候不懂，现在明白了。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">半</span><strong>半亩菜园</strong><time>11-30</time></div><p>棉鞋换底那集有点长，但拆底那段值得看，我之前一直以为棉鞋底是粘的，原来是缝的。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">北</span><strong>北风那个吹</strong><time>11-29</time></div><p>想问下内胎剪的补片和买的胶片哪个更耐用？我用内胎补的雨靴一个月又漏了。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">小</span><strong>小院种葱</strong><time>11-29</time></div><p>内容挺好，就是有几集收音有点闷，院子里风大能理解，希望后面好点。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">旧</span><strong>旧鞋不扔</strong><time>11-28</time></div><p>终于有人认真讲补鞋了，网上全是卖鞋的，没人教怎么把旧的修回去。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">赵</span><strong>赵家三哥</strong><time>11-28</time></div><p>我们村以前也有个修鞋的，后来走了就没人会了，看这个有点想学。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">晴</span><strong>晴天晒被</strong><time>11-27</time></div><p>皮鞋打蜡那集我试了，确实亮，但蜡别上太厚，厚了会起白霜，我第一遍就上多了。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">河</span><strong>河边柳</strong><time>11-27</time></div><p>冬集改周六挺好，之前周中去老是赶不上。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">土</span><strong>土里刨食</strong><time>11-26</time></div><p>线缝那段密度讲得准，我缝鞋底一开始太稀，走两天就松，后来加到每厘米两针才稳。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">南</span><strong>南坡放羊</strong><time>11-26</time></div><p>内容偏北方，南方潮湿天胶容易失效，能不能讲讲回南天怎么保养补过的鞋。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">木</span><strong>木匠老李</strong><time>11-25</time></div><p>补鞋摊那个木架修得结实，桐油刷两遍是对的，我们做木活也这么干。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">花</span><strong>花开半夏</strong><time>11-25</time></div><p>看了几集，节奏慢但看着踏实，适合吃饭时候放着。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">大</span><strong>大集常客</strong><time>11-24</time></div><p>希望多拍点换跟的，我那双皮鞋后跟磨偏得厉害，一直不知道怎么处理。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">石</span><strong>石头缝里长</strong><time>11-24</time></div><p>判断值不值得修那三点很实用，我按这个扔了两双，省得攒一堆修不好的。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">雪</span><strong>落雪无声</strong><time>11-23</time></div><p>棉鞋加毡垫这个细节好，光换底不保暖，冬天还是冻脚。</p></div>
+        <div class="comment"><div class="comment-head"><span class="avatar">路</span><strong>路过的猫</strong><time>11-23</time></div><p>画面朴实，没什么花哨剪辑，反而看得进去。就是希望有集专门讲胶水种类，现在还是有点混。</p></div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="section" id="news">
+      <div class="section-head">
+        <h2>相关资讯与动态</h2>
+        <span class="sub">6 条</span>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/pojie-news01/600/400" alt="旧物修补档案整理现场" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <span class="date">2026-12-02</span>
+            <h4>旧物改造档案新增 12 条，含轮胎内胎剪补片</h4>
+            <p>本批档案覆盖旧皮带改鞋带、内胎剪补片、旧毛衣拆线做鞋垫三类，每条附材料清单与耗时。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/pojie-news02/600/400" alt="镇东头赶集日修鞋摊" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <span class="date">2026-11-30</span>
+            <h4>冬集赶集日调整为每周六，修鞋摊位置不变</h4>
+            <p>镇东头老槐树下继续摆摊，开胶、断底、换跟照常接单，雨靴热补需提前一天送鞋。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/pojie-news03/600/400" alt="补鞋胶品牌对比测试" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <span class="date">2026-11-28</span>
+            <h4>补鞋胶横评：软胶与硬胶在帆布鞋上的表现差异</h4>
+            <p>同一双解放鞋左右脚分别用软胶与硬胶，压合 24 小时后做弯折测试，软胶回弹更好但初粘稍慢。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/pojie-news04/600/400" alt="旧皮鞋皮面发白处理" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <span class="date">2026-11-25</span>
+            <h4>皮面发白能不能救？护理油与打蜡顺序讨论升温</h4>
+            <p>评论区集中讨论皮鞋久放发白的处理，多数经验是先补油养几天再打蜡，直接上蜡会闷住皮面。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/pojie-news05/600/400" alt="断底劳保鞋预处理" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <span class="date">2026-11-22</span>
+            <h4>乡邻送来断底劳保鞋，下集将拍线缝换底全过程</h4>
+            <p>鞋底整体磨穿、鞋面尚好，符合可修条件。计划用 4 号尼龙线走底，配新橡胶底片。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/pojie-news06/600/400" alt="雨靴冷补耐水测试" width="600" height="400" loading="lazy">
+          <div class="news-body">
+            <span class="date">2026-11-19</span>
+            <h4>雨靴冷补耐水时长测试结果公布：平均 11 天</h4>
+            <p>六只冷补雨靴连续泡水测试，最短 7 天、最长 15 天出现渗漏，热补组同期无渗漏。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="section" id="reco">
+      <div class="section-head">
+        <h2>延伸方向与相关条目</h2>
+        <span class="sub">按具体内容方向索引</span>
+      </div>
+      <div class="reco-tags">
+        <a href="#deep">补鞋胶怎么选</a>
+        <a href="#deep">锥子磨刃角度</a>
+        <a href="#featured">解放鞋开胶</a>
+        <a href="#featured">雨靴裂口热补</a>
+        <a href="#featured">旧皮鞋上油打蜡</a>
+        <a href="#featured">棉鞋换底加垫</a>
+        <a href="#guide">旧皮带改鞋带</a>
+        <a href="#updates">轮胎内胎剪补片</a>
+      </div>
+    </section>
+
+    <!-- 11 榜单 -->
+    <section class="section" id="rank">
+      <div class="section-head">
+        <h2>修补手艺难度与完成度排行</h2>
+        <span class="sub">按操作难度从低到高</span>
+      </div>
+      <div class="panel" style="padding:8px 18px;">
+        <ol class="rank-list">
+          <li><span class="rank-no">1</span><span class="rank-name">解放鞋开胶三步补<small>入门 · 胶粘</small></span><span class="rank-score">易 6.2</span></li>
+          <li><span class="rank-no">2</span><span class="rank-name">旧皮鞋上油打蜡全过程<small>入门 · 保养</small></span><span class="rank-score">易 6.0</span></li>
+          <li><span class="rank-no">3</span><span class="rank-name">雨靴裂口冷补<small>初级 · 胶粘</small></span><span class="rank-score">中 7.1</span></li>
+          <li><span class="rank-no">4</span><span class="rank-name">棉鞋换底加垫<small>中级 · 线缝</small></span><span class="rank-score">中 7.8</span></li>
+          <li><span class="rank-no">5</span><span class="rank-name">雨靴裂口热补<small>中级 · 热熔</small></span><span class="rank-score">难 8.4</span></li>
+          <li><span class="rank-no">6</span><span class="rank-name">劳保鞋线缝换底<small>进阶 · 线缝</small></span><span class="rank-score">难 8.9</span></li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="aside-col">
+    <div class="panel aside-panel">
+      <div class="panel-title">本周热看</div>
+      <ol class="side-hot">
+        <li>解放鞋开胶三步补</li>
+        <li>雨靴裂口的热补与冷补</li>
+        <li>赶集日修鞋摊的报价单</li>
+        <li>旧棉鞋换底加垫</li>
+        <li>补鞋锥子怎么磨才顺手</li>
+        <li>旧皮鞋上油打蜡全过程</li>
+      </ol>
+    </div>
+    <div class="panel aside-panel">
+      <div class="panel-title">常用鞋材</div>
+      <ul class="channel-list">
+        <li><a href="#deep">软性补鞋胶</a></li>
+        <li><a href="#deep">2—4 号尼龙线</a></li>
+        <li><a href="#deep">弯头补鞋锥</a></li>
+        <li><a href="#deep">废旧内胎补片</a></li>
+        <li><a href="#deep">橡胶底片</a></li>
+      </ul>
+    </div>
+    <div class="panel aside-panel">
+      <div class="panel-title">关于这院子</div>
+      <p class="side-note">一个人、一个院、一把锥子。修鞋七年，攒下 214 双翻新记录。<br><br>冬集每周六在镇东头老槐树下，热补请提前一天送鞋。</p>
+    </div>
+  </aside>
+
+</div>
+
+<div class="no-result" id="noResult">没有找到匹配的分集或手艺条目，换个说法再试试。</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">
+          <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="10" fill="#a5643c"/>
+            <path d="M11 25c0-4 2-6 5-7l3-1c1-3 3-5 6-5 2 0 3 1 3 3 0 2-2 3-4 4l-2 1c-2 1-3 2-3 4v2H11z" fill="#f6efe2"/>
+            <path d="M12 29h17" stroke="#4a3220" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">我在农村的破鞋生活</span>
+        </div>
+        <p class="foot-desc">北方小院里的旧物修补纪实。修鞋、翻新、赶集，一双一双地做，一步一步地讲。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#featured">破鞋修补实录</a></li>
+          <li><a href="#featured">旧物翻新档案</a></li>
+          <li><a href="#updates">赶集摆摊日常</a></li>
+          <li><a href="#deep">工具与材料</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>入门指引</h4>
+        <ul>
+          <li><a href="#guide">第一次看什么</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#rank">手艺排行</a></li>
+          <li><a href="#reco">延伸方向</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>互动</h4>
+        <ul>
+          <li><a href="#comments">观众留言</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#overview">领域概览</a></li>
+          <li><a href="#categories">内容分类</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 我在农村的破鞋生活 · 乡村生活纪实内容</span>
+      <span>页面内热度、评分、更新数据为内容示例，仅用于呈现条目信息</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 860){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var input = document.getElementById('siteSearch');
+  var btn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+
+  function collectUnits(){
+    var units = [];
+    document.querySelectorAll('#featuredGrid .card, .update-list li, .cat-item, .steps li, .faq details, .news-item, .rank-list li').forEach(function(el){
+      units.push(el);
+    });
+    return units;
+  }
+
+  function runSearch(){
+    if(!input) return;
+    var q = input.value.trim().toLowerCase();
+    var units = collectUnits();
+    if(!q){
+      units.forEach(function(el){ el.style.display = ''; });
+      if(noResult) noResult.style.display = 'none';
+      return;
+    }
+    var hit = 0;
+    units.forEach(function(el){
+      var text = el.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      el.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    if(noResult){
+      noResult.style.display = hit === 0 ? 'block' : 'none';
+      if(hit === 0) noResult.scrollIntoView({block:'nearest'});
+    }
+  }
+
+  if(btn) btn.addEventListener('click', runSearch);
+  if(input) input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  if(input) input.addEventListener('input', function(){
+    if(input.value.trim() === '') runSearch();
+  });
+})();
+</script>
+</body>
+  </html>
